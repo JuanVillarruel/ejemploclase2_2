@@ -12,6 +12,6 @@
 #include <stdlib.h>
 
 int main(void) {
-	puts("!!!Hello World NUEVOOOooooooO!!!!"); /* prints !!!Hello World!!!! */
+	puts("!!!Hello World NUEVOOOoooooooooO!!!!"); /* prints !!!Hello World!!!! */
 	return EXIT_SUCCESS;
 }
